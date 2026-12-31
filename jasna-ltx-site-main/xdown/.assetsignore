@@ -1,0 +1,10 @@
+node_modules
+package.json
+package-lock.json
+bun.lock
+bun.lockb
+wrangler.toml
+wrangler.jsonc
+.wrangler
+.git
+.gitignore
