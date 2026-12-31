@@ -1,8 +1,8 @@
-﻿name = "my-ltx-hub"
+name = "my-ltx-hub"
 compatibility_date = "2026-12-31"
 
 [assets]
-directory = "./dist"
+directory = "."
 
 [[kv_namespaces]]
 binding = "LTX_KV"
